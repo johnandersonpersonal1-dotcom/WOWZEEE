@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p id="details"></p>
+        <script>
+            class Person {
+                constructor(type) {
+                    this.family = type;
+                }
+                present(){
+                    return 'This family has ' + this.family;
+                }
+            
+            }
+            class Model extends Person {
+                    constructor(type, stype){
+                        super(type);
+                        this.sontype = stype;
+                    }
+                    show(){
+                        return this.present() + ", The sons name is " + this.sontype;
+                    }
+            }
+            let familylol = new Model("1 son", "Darren");
+            document.getElementById("details").innerHTML = familylol.show();
+
+        </script>
+    </body>
+</html>
